@@ -1,0 +1,278 @@
+﻿@{
+    ViewData["Title"] = "Sales Dashboard";
+}
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<style>
+    body {
+        background: #f4f6f9;
+        font-family: 'Segoe UI', sans-serif;
+    }
+
+    .header {
+        background: linear-gradient(90deg, #1e3c72, #2a5298);
+        color: white;
+        padding: 15px;
+        text-align: center;
+        font-size: 24px;
+        font-weight: bold;
+        border-radius: 10px;
+    }
+
+    .card-box {
+        background: white;
+        border-radius: 12px;
+        padding: 15px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    }
+
+    .metric {
+        text-align: center;
+    }
+
+        .metric h6 {
+            color: gray;
+            margin-bottom: 5px;
+        }
+
+        .metric h4 {
+            font-weight: bold;
+        }
+
+    canvas {
+        height: 300px !important;
+    }
+
+    .section-title {
+        font-weight: bold;
+        margin-bottom: 10px;
+    }
+</style>
+
+<div class="container mt-3">
+
+    
+    <div class="header mb-4">
+         Sales Analysis & Forecasting Dashboard
+    </div>
+
+    
+    <div class="card-box mb-3">
+        <form id="uploadForm" enctype="multipart/form-data">
+            <div class="row">
+                <div class="col-md-8">
+                    <input type="file" name="file" class="form-control" required />
+                </div>
+                <div class="col-md-2">
+                    <button class="btn btn-success w-100">Upload</button>
+                </div>
+                <div class="col-md-2">
+                    <button type="button" class="btn btn-danger w-100" onclick="resetData()">Reset</button>
+                </div>
+            </div>
+        </form>
+    </div>
+
+
+   
+    <div class="row mb-3">
+        <div class="col-md-3">
+            <div class="card-box metric">
+                <h6>Total Revenue</h6>
+                <h4 id="revenue"></h4>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="card-box metric">
+                <h6>Total Orders</h6>
+                <h4 id="orders"></h4>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="card-box metric">
+                <h6>Top Region</h6>
+                <h4 id="region"></h4>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="card-box metric">
+                <h6>Top Product</h6>
+                <h4 id="product"></h4>
+            </div>
+        </div>
+    </div>
+
+
+
+    <div class="row mb-3">
+        <div class="col-md-4">
+            <div class="card-box">
+                <div class="section-title">Sales by Region</div>
+                <canvas id="barChart"></canvas>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card-box">
+                <div class="section-title">Monthly Sales Trend</div>
+                <canvas id="lineChart"></canvas>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card-box">
+                <div class="section-title">Sales by Category</div>
+                <canvas id="pieChart"></canvas>
+            </div>
+        </div>
+    </div>
+
+   
+    <div class="row">
+        <div class="col-md-8">
+            <div class="card-box">
+                <div class="section-title">Sales Forecast (Next 3 Months)</div>
+                <canvas id="forecastChart"></canvas>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card-box">
+                <div class="section-title">Correlation Heatmap</div>
+                <canvas id="heatmap"></canvas>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<script>
+
+    let charts = {};
+
+    function destroyCharts(){
+        Object.values(charts).forEach(c => c?.destroy());
+        charts = {};
+    }
+
+
+
+    document.getElementById("uploadForm").addEventListener("submit", async e=>{
+        e.preventDefault();
+        let formData = new FormData(e.target);
+
+        await fetch('/Dashboard/UploadCSV', {
+            method:'POST',
+            body: formData
+        });
+
+        loadDashboard();
+    });
+
+
+
+    async function resetData(){
+        await fetch('/Dashboard/ResetData',{method:'POST'});
+        destroyCharts();
+        location.reload();
+    }
+
+
+
+
+    function loadDashboard(){
+
+        destroyCharts();
+
+        fetch('/Dashboard/GetMetrics')
+        .then(r=>r.json())
+        .then(d=>{
+            revenue.innerText = "$ " + d.totalRevenue;
+            orders.innerText = d.totalOrders;
+            region.innerText = d.topRegion;
+            product.innerText = d.topProduct;
+        });
+
+        fetch('/Dashboard/SalesByRegion')
+        .then(r=>r.json())
+        .then(d=>{
+            charts.bar = new Chart(barChart,{
+                type:'bar',
+                data:{
+                    labels:d.map(x=>x.region),
+                    datasets:[{
+                        data:d.map(x=>x.total),
+                        backgroundColor:['#007bff','#dc3545','#ffc107','#28a745']
+                    }]
+                }
+            });
+        });
+
+        fetch('/Dashboard/MonthlySales')
+        .then(r=>r.json())
+        .then(d=>{
+            charts.line = new Chart(lineChart,{
+                type:'line',
+                data:{
+                    labels:d.map(x=>x.month),
+                    datasets:[{
+                        data:d.map(x=>x.total),
+                        borderColor:'#007bff',
+                        fill:true
+                    }]
+                }
+            });
+        });
+
+        fetch('/Dashboard/CategorySales')
+        .then(r=>r.json())
+        .then(d=>{
+            charts.pie = new Chart(pieChart,{
+                type:'pie',
+                data:{
+                    labels:d.map(x=>x.category),
+                    datasets:[{
+                        data:d.map(x=>x.total),
+                        backgroundColor:['#007bff','#dc3545','#ffc107','#28a745']
+                    }]
+                }
+            });
+        });
+
+        fetch('/Dashboard/Forecast')
+        .then(r=>r.json())
+        .then(d=>{
+            charts.forecast = new Chart(forecastChart,{
+                type:'line',
+                data:{
+                    labels:['Month1','Month2','Month3'],
+                    datasets:[{
+                        data:d,
+                        borderColor:'#2a5298',
+                        fill:true
+                    }]
+                }
+            });
+        });
+
+        fetch('/Dashboard/Heatmap')
+        .then(r=>r.json())
+        .then(d=>{
+            charts.heatmap = new Chart(heatmap,{
+                type:'scatter',
+                data:{
+                    datasets:[{
+                        label:'Correlation',
+                        data:d.map(x=>({x:x.quantity,y:x.totalSales})),
+                        backgroundColor:'#ff5733'
+                    }]
+                }
+            });
+        });
+    }
+
+    loadDashboard();
+
+</script>

@@ -1,0 +1,155 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\SalesDashboardAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{303AD939-F88F-8A26-1D90-A5DF354E443C}|SalesDashboardAPI\\SalesDashboardAPI.csproj|c:\\production_cmp\\production_cmp_sychronise_process\\backup_code\\salesdashboardapi\\salesdashboardapi\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{303AD939-F88F-8A26-1D90-A5DF354E443C}|SalesDashboardAPI\\SalesDashboardAPI.csproj|solutionrelative:salesdashboardapi\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{303AD939-F88F-8A26-1D90-A5DF354E443C}|SalesDashboardAPI\\SalesDashboardAPI.csproj|c:\\production_cmp\\production_cmp_sychronise_process\\backup_code\\salesdashboardapi\\salesdashboardapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{303AD939-F88F-8A26-1D90-A5DF354E443C}|SalesDashboardAPI\\SalesDashboardAPI.csproj|solutionrelative:salesdashboardapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{303AD939-F88F-8A26-1D90-A5DF354E443C}|SalesDashboardAPI\\SalesDashboardAPI.csproj|c:\\production_cmp\\production_cmp_sychronise_process\\backup_code\\salesdashboardapi\\salesdashboardapi\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{303AD939-F88F-8A26-1D90-A5DF354E443C}|SalesDashboardAPI\\SalesDashboardAPI.csproj|solutionrelative:salesdashboardapi\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{303AD939-F88F-8A26-1D90-A5DF354E443C}|SalesDashboardAPI\\SalesDashboardAPI.csproj|c:\\production_cmp\\production_cmp_sychronise_process\\backup_code\\salesdashboardapi\\salesdashboardapi\\salesdashboardapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{303AD939-F88F-8A26-1D90-A5DF354E443C}|SalesDashboardAPI\\SalesDashboardAPI.csproj|solutionrelative:salesdashboardapi\\salesdashboardapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{303AD939-F88F-8A26-1D90-A5DF354E443C}|SalesDashboardAPI\\SalesDashboardAPI.csproj|c:\\production_cmp\\production_cmp_sychronise_process\\backup_code\\salesdashboardapi\\salesdashboardapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{303AD939-F88F-8A26-1D90-A5DF354E443C}|SalesDashboardAPI\\SalesDashboardAPI.csproj|solutionrelative:salesdashboardapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{303AD939-F88F-8A26-1D90-A5DF354E443C}|SalesDashboardAPI\\SalesDashboardAPI.csproj|c:\\production_cmp\\production_cmp_sychronise_process\\backup_code\\salesdashboardapi\\salesdashboardapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{303AD939-F88F-8A26-1D90-A5DF354E443C}|SalesDashboardAPI\\SalesDashboardAPI.csproj|solutionrelative:salesdashboardapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{303AD939-F88F-8A26-1D90-A5DF354E443C}|SalesDashboardAPI\\SalesDashboardAPI.csproj|c:\\production_cmp\\production_cmp_sychronise_process\\backup_code\\salesdashboardapi\\salesdashboardapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{303AD939-F88F-8A26-1D90-A5DF354E443C}|SalesDashboardAPI\\SalesDashboardAPI.csproj|solutionrelative:salesdashboardapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{303AD939-F88F-8A26-1D90-A5DF354E443C}|SalesDashboardAPI\\SalesDashboardAPI.csproj|c:\\production_cmp\\production_cmp_sychronise_process\\backup_code\\salesdashboardapi\\salesdashboardapi\\models\\sales.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{303AD939-F88F-8A26-1D90-A5DF354E443C}|SalesDashboardAPI\\SalesDashboardAPI.csproj|solutionrelative:salesdashboardapi\\models\\sales.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\SalesDashboardAPI\\SalesDashboardAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "SalesDashboardAPI\\appsettings.json",
+              "ToolTip": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\SalesDashboardAPI\\SalesDashboardAPI\\appsettings.json",
+              "RelativeToolTip": "SalesDashboardAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-24T13:10:17.571Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\SalesDashboardAPI\\SalesDashboardAPI\\Views\\Dashboard\\Index.cshtml",
+              "RelativeDocumentMoniker": "SalesDashboardAPI\\Views\\Dashboard\\Index.cshtml",
+              "ToolTip": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\SalesDashboardAPI\\SalesDashboardAPI\\Views\\Dashboard\\Index.cshtml",
+              "RelativeToolTip": "SalesDashboardAPI\\Views\\Dashboard\\Index.cshtml",
+              "ViewState": "AgIAAPQAAAAAAAAAAAAAABABAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-24T13:05:30.909Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\SalesDashboardAPI\\SalesDashboardAPI\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "SalesDashboardAPI\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\SalesDashboardAPI\\SalesDashboardAPI\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "SalesDashboardAPI\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T13:02:37.878Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\SalesDashboardAPI\\SalesDashboardAPI\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "SalesDashboardAPI\\Controllers\\DashboardController.cs",
+              "ToolTip": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\SalesDashboardAPI\\SalesDashboardAPI\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "SalesDashboardAPI\\Controllers\\DashboardController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T13:04:34.958Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SalesDashboardAPI.csproj",
+              "DocumentMoniker": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\SalesDashboardAPI\\SalesDashboardAPI\\SalesDashboardAPI.csproj",
+              "RelativeDocumentMoniker": "SalesDashboardAPI\\SalesDashboardAPI.csproj",
+              "ToolTip": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\SalesDashboardAPI\\SalesDashboardAPI\\SalesDashboardAPI.csproj",
+              "RelativeToolTip": "SalesDashboardAPI\\SalesDashboardAPI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-24T13:11:45.181Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\SalesDashboardAPI\\SalesDashboardAPI\\Program.cs",
+              "RelativeDocumentMoniker": "SalesDashboardAPI\\Program.cs",
+              "ToolTip": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\SalesDashboardAPI\\SalesDashboardAPI\\Program.cs",
+              "RelativeToolTip": "SalesDashboardAPI\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T13:03:05.66Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\SalesDashboardAPI\\SalesDashboardAPI\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "SalesDashboardAPI\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\SalesDashboardAPI\\SalesDashboardAPI\\Properties\\launchSettings.json",
+              "RelativeToolTip": "SalesDashboardAPI\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAABcAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-24T15:56:36.635Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Sales.cs",
+              "DocumentMoniker": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\SalesDashboardAPI\\SalesDashboardAPI\\Models\\Sales.cs",
+              "RelativeDocumentMoniker": "SalesDashboardAPI\\Models\\Sales.cs",
+              "ToolTip": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\SalesDashboardAPI\\SalesDashboardAPI\\Models\\Sales.cs",
+              "RelativeToolTip": "SalesDashboardAPI\\Models\\Sales.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T13:01:50.884Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
